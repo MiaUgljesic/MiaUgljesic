@@ -39,7 +39,7 @@
     <text x="30" y="32" class="hud-title">GITHUB ACTIVITY</text>
     <text x="30" y="48" class="hud-sub">CONTRIBUTIONS // LAST 12 MONTHS</text>
 
-    <text x="1002" y="32" text-anchor="end"><tspan class="hud-label-pink">TOTAL CONTRIBUTIONS: </tspan><tspan class="hud-val-pink">501</tspan></text>
+    <text x="1002" y="32" text-anchor="end"><tspan class="hud-label-pink">TOTAL CONTRIBUTIONS: </tspan><tspan class="hud-val-pink">481</tspan></text>
     <line x1="30" y1="56" x2="1002" y2="56" stroke="#4A1F38" stroke-width="1" />
   </g>
 
@@ -1163,6 +1163,9 @@
       </rect>
 <rect x="988" y="92" width="14" height="14" rx="2" ry="2" fill="#1F0E18" data-count="0" data-date="2026-12-20">
         <title>0 contributions on 2026-12-20</title>
+      </rect>
+<rect x="988" y="110" width="14" height="14" rx="2" ry="2" fill="#1F0E18" data-count="0" data-date="2026-12-21">
+        <title>0 contributions on 2026-12-21</title>
       </rect>
 
   </g>
